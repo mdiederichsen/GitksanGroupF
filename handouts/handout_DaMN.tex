@@ -30,7 +30,7 @@ Gitksan:
 \begin{itemize}
     \item Language spoken in northwestern BC, around drainage of Skeena river
     \item 255 fluent speakers as reported by \textcite{gessner2022status}
-    \item Interor branch of Tsimshianic family, mutually intelligble with sister language Nisg̱a'a
+    \item Interior branch of Tsimshianic family, mutually intelligble with sister language Nisg̱a'a
     \item Some typological similarities to Salish languages
     \begin{itemize}
         \item Predicate-initial word order (VSO)
@@ -557,10 +557,19 @@ First pass:
 \begin{itemize}
     \item exhaustive when combined with numerals
     \item can be used independently of numerals (similar to English \textit{only})
+\item preferred in subtraction, such that it seems to pattern with a strict subset reading
 \end{itemize}
 
-
-
+Going along those lines the maximality is of the individuals, while the strict subset is given by a contextually provided set of alternatives. Recall the comment after (29), repeated below:
+\begin{exe}
+    \ex{\glll 
+        ga'as Hector ḵ'am gilbilhl duus \\
+        ga'a[-t]=s Hector  ḵ'am   gilbil=hl duus \\
+        see[3.\Ii]=\Pn{} Hector only two=\Cn{} cat \\
+    \glt "Hector only saw two cats." \hfill HH.09.24.2026 \\
+    \textit{Comment:} So there is more but I only seen two. People are trying to show me, but I still can't see it, because I'm fixed on the two that I like.
+    }
+\end{exe}
 
 \section{Measurement and comparison}
 
@@ -862,7 +871,7 @@ Comparing across dimensions:
 
 \begin{exe}
     \ex \glll
-    Sag̱ayt k’i’yhl ‘mag̱alus dip Andrew g̱an Matthias. \\
+    Sag̱ayt k’i’yhl ‘mag̱alus dip dip Andrew g̱an Matthias. \\
     Sag̱ayt k’i’y=hl ‘mag̱alu[-t]=s dip Andrew g̱an Matthias. \\
     together one=\Cn{} \Pl.crazy[-3.\Ii]=\Pn{} \Assoc{} Andrew \Pcnj{} Matthias \\
     \glt "Andrew is as crazy as Matthias; they are as crazy as each other, Andrew and Matthias." \hfill HH.2026.11.05 (SF)
@@ -901,101 +910,29 @@ Comparing across dimensions:
 
 \subsection{Comparative semantics}
 
-I won't pursue a full analysis of all of the degree elements we've just seen here. But I will argue that the semantics proposed by \textcite{aonukiDegreeConstructionsGitksan, aonukiScalesensitivityComparativesMeasure, aonukiDifferentialMeasurePhrases2025} for
-e.g. \textit{’wii ’nakw} may need some revision. 
+Semantics for \textit{’wii ’nakw} \(⟨⟨e, d⟩, t⟩\) from \textcite{aonukiDifferentialMeasurePhrases2025} (explicitly differential):
 
-Aonuki describes the semantics of \textit{’wii ’nakw} and similar elements as inherently differential, and draws a comparison with Japanese:
-
-\begin{exe}
-    \ex \textbf{Context}: The height of the maple tree is 7 m, and \dots \gll
-    Matsu-no ki-wa 8 m takai \\
-    pine-\Gen{} tree-\Top{} 8 tall \\
-    \glt `The pine tree is 8 m taller.' \parencite[2]{aonukiScalesensitivityComparativesMeasure}
-\end{exe}
-
-\begin{exe}
-    \ex \textbf{Context}: That table is 4 feet long, and \dots \gll
-    K’i’y=hl t’imk’aax \textbf{win} ’wii ’nakw[-t]=hl ha’niitxookxw t=un \\
-    one=\Cn{} surface.armspan \textbf{\Comp{}} big long[-3.\Ii]=\Cn{} table \Pn=\Dem.\Prox \\
-    \glt "This table is one arm span longer." \parencite[3]{aonukiScalesensitivityComparativesMeasure} \hfill (VG)
-    \label{ex:one-armspan-longer}
-\end{exe}
-
-Aonuki notes that the same morphology with a minimum-standard gradable adjective gives an absolute interpretation instead:
-
-\begin{exe}
-    \ex \gll 
-    (K’i’y=hl) hlek moos win k’ak[-t]=hl aats’ip \\
-    one=\Cn{} crook thumb \Comp{} open[-3.\Ii]=\Cn{} door \\
-    \glt "The door is open by one inch." \parencite[3]{aonukiScalesensitivityComparativesMeasure} \hfill  (VG-v., HH-v.)
-\end{exe}
-
-All of these forms involve the complementizer \textit{win}, which we have seen in other differential uses earlier. 
-
-The semantics for \textit{’wii ’nakw} \(⟨⟨e, d⟩, t⟩\) from \textcite[147]{aonukiDifferentialMeasurePhrases2025} is characterized as explicitly differential:
-
-\begin{exe}
-    \ex \den[C]{’wii ’nakw} = \(\lambda x . \lambda d : d \in D_{length} \land 
-    g(1) \in D_{length} . \text{Length}(x)(w_i) \ge g(1) + d\)
-\end{exe}
-
-\textcite[16-19]{aonukiScalesensitivityComparativesMeasure} elaborates on this, proposing that a simpler \textit{’wii ’nakw} of type \(⟨e, d⟩\) composes with an Adj head: 
-
-\begin{exe}
-    \ex \den[c]{’wii ’nakw} = \(\lambda x . \text{Length}(x)\)
-\end{exe}
-
-It is then the adjectivizing head that introduces standard and differential semantics "as a counterpart of an overt nominalizer":
-
-\begin{exe}
-    \ex \den[c]{\(\varnothing_{AdjC_{1}}\)} \(\lambda G_{\langle e,d \rangle} . \lambda d . \lambda x.
-    G(x) \ge \textsc{standard}(G)(g(C_1))+d
+\(\lambda x . \lambda d : d \in D_{length} \land 
+    g(1) \in D_{length} . \text{Length}(x)(w_i) \ge g(1) + d
 \)
-\end{exe}
 
-The combination of these elements is revised to include a comparison class: 
+Semantics for \textit{’wii ’nakw} \(⟨e, d⟩\) from \textcite{aonukiScalesensitivityComparativesMeasure}:
 
-\begin{exe}
-    \ex \den[C]{’wii ’nakw\(_{C_{1}}\)} = \(\lambda d . \lambda x :\text{Length}(x) \ge \textsc{standard}(\text{Length}(g(C_1)(x)) + d\)
-\end{exe}
+\(\lambda x . \text{Length}(x)
+\)
 
-A measure phrase like \textit{k’i’y=hl t’imḵ’aax} is then given as:
+which composes with Adj head that introduces standard and differential:
 
-\begin{exe}
-    \ex \den[c]{k’i’y=hl t’imḵ’aax} = \(\lambda D_{〈d,t〉} . \textsc{max}(D) \ge \) one arm span
-\end{exe}
+\(\lambda G_{\langle e,d \rangle} . \lambda d . \lambda x.
+    G(x) \ge \textsc{standard}(G)(g(1))+d
+\)
 
-The composition for \ref{ex:one-armspan-longer} (but without the comparison class) is given as below:
+I think it's too strong to have the \(+ d\) differential bit here; should only be saying, longer than the standard of comparison. 
+The differential degree can be adjoined with \textit{win \dots}.
 
-[come back to this image / perhaps put later one]
+[will fill this in + a bunch more above]
 
-\begin{figure}[H]
-    \includegraphics[scale=0.35]{one-armspan-longer-denotation.png}
-    \label{fig:one-armspan-longer-denotation}
-\end{figure}
-
-\vspace{-1cm}
-
-The above denotation ignores the contribution of the complementizer \textit{win}, which I believe is the locus of differential semantics.
-Since Aonuki takes \textit{’wii ’nakw} to be inherently differential, she argues that it cannot compose with a morpheme like \textsc{pos} which can quantify existentially over its degree argument, 
-since otherwise it would not be able to combine with a measure phrase like \textit{k’i’y=hl t’imḵ’aax}.
-
-However, if the combination with the measure phrase is mediated by \textit{win}, this problem should soften. This could work in a couple of different ways;
-the \(+ d\) component could remain as part of the denotation of \textit{’wii ’nakw}, and later \textit{win} + \textit{k’i’y=hl t’imḵ’aax} could specify the value of \(d\), much like Aonuki has. 
-In comparisons without an explicit differential MP the \(+ d\) component simply happens not to be very `active.'
-
-\textit{’wii ’nakw[-t]=hl ha’niitxookxw t=un} should then be compatible with combining either with (i) covert \textsc{pos}, yielding simply `the table is long'; 
-(ii) a contetxtually salient individual/set of individuals; or (iii) an overt comparand introduced with the preposition \textit{a} and a connective (as in \textit{a[-t]=s Matthias}).
-In turn,, (ii) and (iii) should be compatible with a differential MP specified with \textit{win}.
-
-The issue is how to deal with the degree-nominalized forms. In these cases the \(+ d\) component could behave like minimum-standard adjectives, expressing the difference between e.g. the table's length, and zero.
-But alternatively, we could return toward Aonuki's simpler semantics for \textit{(’wii) ’nakw} which only returns the length/height of its argument, with comparative meaning added later. 
-Currently I wonder whether for certain predicates, a morpheme like \textit{’wii} or \textit{hlep} can be used to introduce comparison. 
-Degree-nominalizing \textit{g̱a}- does not do this, but keeps a degree argument that can be identified with a measure phrase. 
-
-Of course there is much that remains to be clarified and formalized here!
-
-\newpage  
+\newpage 
 
 \printbibliography
 
