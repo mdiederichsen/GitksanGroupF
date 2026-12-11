@@ -137,7 +137,7 @@ four \Cnt{} \Fut{}-1Pl.\I{} 1Pl.\I{} separate-3.\Ii{} \Prep{}=\Cn{} around 1.\I{
 
 A significant part of our project looks at the syntax and semantics of numerals in Gitksan. This section gives some emperical background, as well as preliminary investigations into the theory.
 
-To our knowledge, there is no literature narrowly focused on the syntax and semantics of numerals in Gitksan. \textcite{bicevskisQuantificationGitksan2017} discusses numerals, however it is only one of the many quantificational items that they discuss. 
+To our knowledge, there is no literature narrowly focused on the syntax and semantics of numerals in Gitksan. \textcite{bicevskisQuantificationGitksan2017} discuss numerals, however it is only one of the many quantificational items that they discuss. 
 
 
 \subsection{Gitksan numerals}
@@ -317,19 +317,19 @@ There are few hard-set generalizations about numerals semantically, but one assu
     \end{xlist}
 \end{exe}
 
-One way to encode this is to treat numerals as denoting a minimal cardinality of the individual it combines with \parencite{bylinina2020numeral}. 
+One way to encode this is to treat numerals as denoting a minimal cardinality of the individual it combines with. 
 
 \begin{exe}
-    \ex $\llbracket \text{two bears} \rrbracket = \lambda x.\#x=2 \wedge \text{bear}(x)$ REMOVE??
+    \ex $\llbracket \text{two bears} \rrbracket = \lambda x.\#x=2 \wedge \text{bear}(x)$ REMOVE?? 
 \end{exe}
 
 One way to derive an "exactly" meaning for numerals is via an \textit{exhaustivity} operator \textsc{exh} \parencite{spector2013bare, bylinina2020numeral}. Informally, it "cuts off" the higher readings by denying stronger alternatives:
 
 \begin{exe}
-    \ex $\llbracket \textsc{exh } S\rrbracket$ = 1 iff $\llbracket S\rrbracket$ = 1 and for any stronger alternative $S'$ to $S$: $\llbracket S' \rrbracket = 0$ \parencite[10]{bylinina2020numeral}
+    \ex $\llbracket \textsc{exh } S\rrbracket$ = 1 iff $\llbracket S\rrbracket$ = 1 and for any stronger alternative $S'$ to $S$: $\llbracket S' \rrbracket = 0$ \hfill \parencite[10]{bylinina2020numeral}
 \end{exe}
 
-\subsection{Exhaustivity}
+\subsection{Exhaustivity in Gitksan}
 
 \subsubsection{\textit{g̱abi}}
 
@@ -404,7 +404,44 @@ There could also potentially be a semantic clash between \textit{ḵ'am} and \te
 \subsubsection{\textit{ḵ'am}}
 
 \subsubsection{Mysterious \textit{dehl}}
-hello
+
+More recently, HH produced the word \textit{dehl/dihl}, which seems to interact with exhaustivity. 
+
+\begin{exe}
+    \ex
+    \begin{xlist}
+        \item \glll
+            dimis g̱abiihl dim dog̱o'y\\
+            dimis \Cnt{}=\Cn{} \Prosp{} doḵ-o-'y\\
+            ??? \Cnt{}=\Cn{} \Prosp{} take.\Pl{}-\Tr{}-\Fsg{}.\Ii{} \\
+            \glt "How many am I going to (=supposed to) take?" \hfill HH.\ElicitationDate{} (VF)
+         \item \glll
+            gwile'l dehl\\
+            gwile'l dehl \\
+            three dehl \\
+            \glt "Three only." \hfill HH.\ElicitationDate{} (VF)
+    \end{xlist}
+\end{exe}
+
+\textit{dehl} can appear alongside \textit{ḵ'am}, but supposedly with different meanings. HH gives the following paradigm.
+
+\begin{exe}
+    \ex 
+    \begin{xlist}
+    \item \glll
+    ḵ'am gilbil dog̱an \\
+    ḵ'am gilbil doḵ-a-n\\
+    only two take.\Pl{}-\Tr{}-\Ssg{}.\Ii{} \\
+    \glt "Take only two (=maximum two)." \hfill HH.2026.12.03 (VF) \\
+    \textit{Comment:} "Can be one or two."
+    \item \glll
+    ḵ'am gilbil dihl dog̱an \\
+    ḵ'am gilbil dihl doḵ-a-n\\
+    only two dihl take.\Pl{}-\Tr{}-\Ssg{}.\Ii{} \\
+    \glt "Take two (=exactly two)." \hfill HH.2026.12.03 (VF) \\
+    \textit{Comment:} "Can't change it to one can't change it to three." 
+    \end{xlist}
+\end{exe}
 
 \section{Measurement and comparison}
 
