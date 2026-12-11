@@ -166,11 +166,7 @@ A significant part of our project looks at the syntax and semantics of numerals 
 To our knowledge, there is no literature narrowly focused on the syntax and semantics of numerals in Gitksan. \textcite{bicevskisQuantificationGitksan2017} discuss numerals, however it is only one of the many quantificational items that they discuss. 
 
 
-\subsection{Gitksan numerals}
-
-Gitksan numerals have been documented at least since \textcite{hindle1973dictionary}, with some of the following properties:
-
-There are three separate forms for numerals depending on the noun the numeral is modifying:
+However, Gitksan numerals have been documented at least since \textcite{hindle1973dictionary}. There are three separate forms for numerals depending on the noun the numeral is modifying:
 
 \begin{itemize}
     \item \textbf{Things:} \textit{k'i'y} - one, \textit{gilbil} - two
@@ -355,6 +351,8 @@ One way to derive an "exactly" meaning for numerals is via an \textit{exhaustivi
     \ex $\llbracket \textsc{exh } S\rrbracket$ = 1 iff $\llbracket S\rrbracket$ = 1 and for any stronger alternative $S'$ to $S$: $\llbracket S' \rrbracket = 0$ \hfill \parencite[10]{bylinina2020numeral}
 \end{exe}
 
+This denotation is quite vague however, since it is not specified what a "stronger altenrative" to a numeral is. We will first look at the data on exhaustive interpretations in Gitksan, and then propose a preliminary denotation that builds on the above ideas.
+
 \subsection{Exhaustivity in Gitksan}
 
 \subsubsection{\textit{g̱abi}}
@@ -429,25 +427,52 @@ There could also potentially be a semantic clash between \textit{ḵ'am} and \te
 
 \subsubsection{\textit{ḵ'am}}
 
-\textit{ḵ'am} also looks like it functions as an exhaustive operator
+The word \textit{ḵ'am} is close to English "only", and can be used in focus constructions.
+
+\begin{exe}
+    \ex \begin{xlist}
+        \item\gll
+            ḵ'am gya'a-'y=hl Mary\\
+            ḵ'am see-\Fsg{}.\Ii{}=\Cn{} Mary\\
+            \glt "I only saw Mary." \hfill  (sf) \parencite[104]{martinExhaustivityFocusMarking}
+        \item\gll
+            ḵ'am Mary=hl gya'a-'y\\
+            ḵ'am Mary=\Cn{} see-\Fsg{}.\Ii{}\\
+            \glt "I only saw Mary." \hfill  (sf) \parencite[104]{martinExhaustivityFocusMarking}
+    \end{xlist}
+\end{exe}
+
+When applied to numerals, \textit{ḵ'am} also seems to function as an exhaustive operator. The quantified argument can appear either pre- or post- predicatively
+\begin{exe}
+    \ex \begin{xlist}
+    \item \label{ex:kampre} \glll k'am gilbil smex ga'ay \\
+    k'am gilbil smex ga'a-y \\
+    only two bear see-\Fsg{}.\Ii{} \\
+    `I saw only two bears ' \hfill HH.2026.10.01 (SF)
+    \item  \glll ga'ay k'am gilbil smex\\
+    ga'a-y  k'am gilbil smex\\
+    see-\Fsg{}.\Ii{} only two bear \\
+    `I saw only two bears ' \hfill HH.2026.10.01 (SF)
+    \end{xlist}
+\end{exe}
 
 \begin{exe}
     \ex{\glll 
         ga'as Hector ḵ'am gilbilhl duus \\
         ga'a[-t]=s Hector  ḵ'am   gilbil=hl duus \\
         see[3.\Ii]=\Pn{} Hector only two=\Cn{} cat \\
-    \glt "Hector only saw two cats." \hfill HH.9/24/2026
+    \glt "Hector only saw two cats." \hfill HH.09.24.2026 \\
+    \textit{Comment:} So there is more but I only seen two. People are trying to show me, but I still can't see it, because I'm fixed on the two that I like.
     }
 \end{exe}
 
-Comment: "So there is more but I only seen two. People are trying to show me, but I still can't see it, because I'm fixed on the two that I like."
 
 \begin{exe}
     \ex \glll
     ḵ'am k'i'iy ji ligi g̱abihl asag̱an \\
     ḵ'am k'i'iu ji ligi g̱abi=hl asag̱a-n \\
     only one \Irr{} \Dwid{} \Cnt{}=\Cn{} want-\Ssg{}.\Ii{}\\
-    \glt "[You take] one or as many as you want." \hfill HH.12/03/2026 (VF)
+    \glt "[You take] only one or as many as you want." \hfill HH.12/03/2026 (VF)
 \end{exe}
 
 \subsubsection{Mysterious \textit{dehl}}
@@ -461,12 +486,12 @@ More recently, HH produced the word \textit{dehl/dihl}, which seems to interact 
             dimis g̱abiihl dim dog̱o'y\\
             dimis \Cnt{}=\Cn{} \Prosp{} doḵ-o-'y\\
             ??? \Cnt{}=\Cn{} \Prosp{} take.\Pl{}-\Tr{}-\Fsg{}.\Ii{} \\
-            \glt "How many am I going to (=supposed to) take?" \hfill HH.\ElicitationDate{} (VF)
+            \glt "How many am I going to (=supposed to) take?" \hfill HH.2026.12.03 (VF)
          \item \glll
             gwile'l dehl\\
             gwile'l dehl \\
             three dehl \\
-            \glt "Three only." \hfill HH.\ElicitationDate{} (VF)
+            \glt "Three only." \hfill HH.2026.12.03 (VF)
     \end{xlist}
 \end{exe}
 
@@ -481,7 +506,7 @@ More recently, HH produced the word \textit{dehl/dihl}, which seems to interact 
     only two take.\Pl{}-\Tr{}-\Ssg{}.\Ii{} \\
     \glt "Take only two (=maximum two)." \hfill HH.2026.12.03 (VF) \\
     \textit{Comment:} "Can be one or two."
-    \item \glll
+    \item \ref{ex:gabiasnumber} \glll
     ḵ'am gilbil dihl dog̱an \\
     ḵ'am gilbil dihl doḵ-a-n\\
     only two dihl take.\Pl{}-\Tr{}-\Ssg{}.\Ii{} \\
@@ -489,6 +514,41 @@ More recently, HH produced the word \textit{dehl/dihl}, which seems to interact 
     \textit{Comment:} "Can't change it to one can't change it to three." 
     \end{xlist}
 \end{exe}
+
+We are not yet sure about the status of \textit{dehl}/\textit{dihl}. It does not show up in any resource we have searched so far. HH gives the hint that it is an old form, younger speakers might not use it.
+
+\subsection{$\llbracket\text{g̱abi}\rrbracket$ and $\llbracket\text{ḵ'am}\rrbracket$}
+
+Some desiderata for the denotations of \textit{g̱abi} and \textit{ḵ'am}.
+
+\textit{g̱abi}:
+\begin{itemize}
+    \item exhaustive when combined with numerals
+    \item can be used independently to mean "number" or "amount"
+\end{itemize}
+
+
+First pass:
+
+\begin{exe}
+    \ex $\llbracket\text{g̱abi}\rrbracket = \lambda P\lambda d\lambda x.\#(\textsc{max}(x))=d \wedge P(x)$
+\end{exe}
+
+\begin{exe}
+    \ex 
+    \begin{forest}
+        [{$\lambda x.\#(\textsc{max}(x))=2 \wedge bear(x)$}[{gilbil \\ $2$}] [{$\lambda d\lambda x.\#(\textsc{max}(x))=d \wedge bear(x)$} [{g̱abi \\ $\lambda P\lambda d\lambda x.\#(\textsc{max}(x))=d \wedge P(x)$}] [{smex \\ $\lambda x.\text{bear}$(x)}]]]
+    \end{forest}
+\end{exe}
+
+\textit{ḵ'am}:
+\begin{itemize}
+    \item exhaustive when combined with numerals
+    \item can be used independently of numerals (similar to English \textit{only})
+\end{itemize}
+
+
+
 
 \section{Measurement and comparison}
 
