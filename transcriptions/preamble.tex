@@ -104,6 +104,17 @@
 \newcommand{\tsb}{\textsubbar} % combining macron below (from TIPA)
     % can also type directly from First Voices or SIL keyboards
 
+
+% Denotation brackets:
+\newcommand\den[2][]{%
+  \ensuremath{%
+    \left\llbracket
+    \begin{tabular}{@{}l@{}}
+    #2
+    \end{tabular}
+    \right\rrbracket^{#1}}}
+
+
 \makeglossaries
 
 \newcommand{\ElicitationDate}{2026.XX.XX}
