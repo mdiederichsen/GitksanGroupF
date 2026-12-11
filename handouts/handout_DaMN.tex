@@ -75,7 +75,7 @@ three \Pcnj=\Cn{} four egg \Ccnj{} all.together seven egg\\
 \glt "three including four and all together is seven" \hfill HH.12/03/2026 (VF) (VG) 
 \end{exe}
 
-\subsection{multiplication}
+\subsection{Multiplication}
 
 Multiplication is similar to addition except that it uses \textit{di} instead of \textit{g̱an}
 
@@ -287,7 +287,7 @@ Adjectives can also compose using attributive \Attr{} marking, which is degraded
 
 
 
-All in all, we get the following distribution (many examples not shown):
+All in all, we get the following distribution:
 
 \begin{center}
 \begin{tabular}{|c |c | c|} 
@@ -307,7 +307,27 @@ In sum, numerals do not pattern alongside \textit{hilt}, and they are not compat
 
 \subsection{Semantics of numerals}
 
-Numerals ar
+There are few hard-set generalizations about numerals semantically, but one assumption is that they encode only an "at least" meaning, such that they are defeasibly compatible with higher interpretations. 
+
+\begin{exe}
+    \ex \begin{xlist}
+    \item I saw \textbf{two} bears $\equiv$ I saw \textbf{two or more} bears
+    \item \textbf{Context:} \textit{After you went on a walk, someone asks:} Did you see two bears? \\
+    \textit{You answer:} Yes, I saw two bears, and actually I saw five in total.
+    \end{xlist}
+\end{exe}
+
+One way to encode this is to treat numerals as denoting a minimal cardinality of the individual it combines with \parencite{bylinina2020numeral}. 
+
+\begin{exe}
+    \ex $\llbracket \text{two bears} \rrbracket = \lambda x.\#x=2 \wedge \text{bear}(x)$ REMOVE??
+\end{exe}
+
+One way to derive an "exactly" meaning for numerals is via an \textit{exhaustivity} operator \textsc{exh} \parencite{spector2013bare, bylinina2020numeral}. Informally, it "cuts off" the higher readings by denying stronger alternatives:
+
+\begin{exe}
+    \ex $\llbracket \textsc{exh } S\rrbracket$ = 1 iff $\llbracket S\rrbracket$ = 1 and for any stronger alternative $S'$ to $S$: $\llbracket S' \rrbracket = 0$ \parencite[10]{bylinina2020numeral}
+\end{exe}
 
 \subsection{Exhaustivity}
 
