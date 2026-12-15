@@ -2,6 +2,9 @@
 
 \input{../transcriptions/preamble}
 
+\newcommand{\denote}[1]{\llbracket \text{#1} \rrbracket}
+\newcommand{\type}[2]{\langle #1, #2 \rangle}
+
 \begin{document}
 
 \title{Towards a denotation for \textit{g̱abi}}
@@ -14,7 +17,7 @@
 We see \textit{g̱abi} appear with \textit{am}, \textit{hogax̱}, and \textit{silkw}. This is a little more than lexicalized "enough", there is some pattern to capture here.
 
 \begin{exe}
-    \ex
+    \ex \label{ex:amgabi}
     \begin{xlist}
         \item \textbf{Context:} We want to bake a pie, and you are not sure if there are enough berries. 
         \item \glll amhl g̱abiihl maa'yaa  \\
@@ -29,7 +32,7 @@ We see \textit{g̱abi} appear with \textit{am}, \textit{hogax̱}, and \textit{si
 \end{exe}
 
 \begin{exe}
-    \ex \textbf{Context:} Someone is chopping wood and you want to say that it's enough. 
+    \ex \label{ex:hogaxgabi} \textbf{Context:} Someone is chopping wood and you want to say that it's enough. 
     \glll hlaa hogax̱hl g̱abiihl jebin  \\
     hlaa hogax̱=hl g̱abii=hl jeb-n   \\
     \Incep{} good=\Cn{} \Cnt{}=\Cn{} do-\Ssg{}.\Ii{} \\
@@ -37,7 +40,7 @@ We see \textit{g̱abi} appear with \textit{am}, \textit{hogax̱}, and \textit{si
 \end{exe}
 
 \begin{exe}
-    \ex \glll silkw g̱abiihl smex ga'a'y \\
+    \ex \label{ex:silkw gabi} \glll silkw g̱abiihl smex ga'a'y \\
     silkw g̱abii=hl smex ga'a-'y\\
     amazing \Cnt{}=\Cn{} bear see-\Fsg{}.\Ii{}\\
     `I saw a lot [=an amazing amount] of bears.' \hfill HH.2026.10.01 (VF)
@@ -76,16 +79,16 @@ Nee-dii hogax̱ gabi-si'im \\
 \end{exe}
 
 \begin{exe}
-    \ex 
+    \ex \label{ex:xwsdinsofus}
     \begin{xlist}
         \item\glll  ?? dim xwsdins 'nuu'm \\
       {} dim xwsdins g̱abii-'m \\
      {} \Prosp{} five \Fpl{}.\Iii{} \\
-    \textit{Intended: }`We will be five.' \hfill HH.2026.10.08 (SF)
-    \item \glll dim xwsdins g̱abii'm \\
-     dim xwsdins g̱abi-'m \\
-    \Prosp{} five \Cnt{}-\Fpl{}.\Ii{} \\
-    `We will be five.'\hfill HH.2026.10.08 (SF) 
+    \textit{Intended: }`We will be five.' \hfill HH.2026.10.08 + HH.2026.10.08 (SF)
+    \item \glll dim xwsdins(hl) g̱abii'm \\
+     dim xwsdins(=hl) g̱abi-'m \\
+    \Prosp{} five(=\Cn{}) \Cnt{}-\Fpl{}.\Ii{} \\
+    `We will be five.'\hfill HH.2026.10.08 + HH.2026.10.29 (SF) 
     \end{xlist}
 \end{exe}
 
@@ -184,7 +187,7 @@ But NOT in a non-maximal NP.
     \end{xlist}
 \end{exe}
 
-\subsection{In the result of an arithmetic operation}
+\subsection{In the result phrase of an arithmetic operation}
 
 The only example I could find is with the potentially weird \textit{di-}. Having \textit{g̱abi} in the result phrase seems like a safe generalization however. Do we have other examples with arithmetic and \textit{g̱abi} in result phrase?
 \begin{exe}
@@ -194,8 +197,80 @@ three \Com{} four \Ccnj{} all.together ten \Com{} two \Cnt{}-3.\Ii{}\\
     \glt "three by four and all together is twelve in total" \hfill HH.2026.12.03 (VF) (SG)
 \end{exe}
 
-\section{Syntax trees}
+\section{Ideas}
 
-\section{LFs}
+\subsection{\textit{g̱abi} as Hackl (2000)-style \textit{many}}
+
+Idea:
+
+Hackl (2000) introduces \textit{many} as a "parametrized determiner" which has as its first argument slot a degree $d$. 
+
+\[\denote{\textit{many}} = \lambda d. \lambda P_{\type{e}{t}}.\lambda Q_{\type{e}{t}} d\text{-many } x \text{ are st. }P(x) =1 \wedge Q(x)=1\]
+
+This is done for compositional purposes in comparative structures such as \textit{no fewer than four students were standing in square formation}, but the main point is that it inspire the idea of a sometimes-null "count" morpheme that composes with degrees to yield a quantificational or predicative meaning. 
+
+Bylinina \& Nouwen (2020) propose a simpler version of \textsc{many}, which is useful if we assume bare numerals are of type $d$, thus being unable to compose with nouns. 
+
+\[\denote{\textsc{many}} = \lambda d \lambda x . \#x=d\]
+
+In this case, $\denote{\text{twelve}}$ denotes a degree $d = 12$, so they compose as follows:
+
+\[\denote{\text{twelve} \textsc{ many}}= \lambda x. \#x = 12\]. 
+
+This is functionally identical to Spector (2016)'s $\denote{\texttt{isCard}}$, which takes degrees and returns a property.
+
+\[\denote{\texttt{isCard}}=\lambda n_d . \lambda x_e . |x| = n\]
+
+We can take inspiration from this idea by supposing that \textit{g̱abi} instantiates a counting operator like \textsc{many}. However, syntactic evidence points to the fact that \textit{g̱abi} composes with its right-hand complement first. Reasons for believing this are:
+
+\begin{enumerate}
+    \item \ref{ex:xwsdinsofus}, and other examples show that \Cn{} can appear between \textit{g̱abi} and the numeral, and if \Cn{} is at all indicative of something being an argument, we might expect the \textit{g̱abi}-phrase to compose first. Although, the majority of data we have actually do not show the \Cn{}, I presume this is due to phonological deletion.
+    \item Examples \ref{ex:amgabi}, \ref{ex:hogaxgabi}, \ref{ex:silkw gabi} show \textit{g̱abi} composing productively with an adjective, and given the \Cn{} I once again expect that the \textit{g̱abi}-phrase compose first. 
+    \item This also means I am assuming a relatively similar structure between Num-\textit{g̱abi} and Adj-\textit{g̱abi}. Given that one is type $d$, and the other type $\type{e}{t}$, this may not be a well-founded assumption. In fact, there might be principled reasons why \textit{g̱abi} composes with the numeral first, since in the adjectival cases I assume there is a null degree. 
+\end{enumerate}
+
+ Taking inspiration from the above sources, and following the hypothesis that \textit{g̱abi} composes with its complement, we might posit the following denotation.
+
+ \[\denote{\text{g̱abi}} = \lambda P\lambda d\lambda x.\#(x)=d \wedge P(x)\]
+
+ A tree for \textit{xwsdinshl g̱abiihl smex} might look like, ommiting the connective, whose semantic contribution is unclear. This might get existential or definite interpretations depending on its definiteness value, which is assigned by some higher head.
+
+ \begin{exe}
+    \ex 
+    \begin{forest}
+        [{$\lambda x.\#x=5 \wedge bear(x)$ \\ $\type{e}{t}$}[{xwsdins \\ $5$ \\ $d$}] [{$\lambda d\lambda x.\#x=d \wedge bear(x)$ \\ $\type{d}{\type{e}{t}}$} [{g̱abi \\ $\lambda P\lambda d\lambda x.\#x=d \wedge P(x)$ \\ $\type{\type{e}{t}}{\type{d}{\type{e}{t}}}$}] [{smex \\ $\lambda x.\text{bear}(x)$ \\ $\type{e}{t}$}]]]
+    \end{forest}
+\end{exe}
+
+
+Or, if we take \textit{g̱abi} to more closely reflect the compositional order of \textsc{many}, we might posit the following derivation.
+
+ \begin{exe}
+    \ex 
+    \begin{forest}
+        [{$\lambda x.\#x=5 \wedge \text{bear}(x)$ \\ $\type{e}{t}$}[{$\lambda P\lambda x.\#x=5 \wedge P(x)$ \\ $\type{\type{e}{t}}{\type{e}{t}}$} [{xwsdins \\ $5$ \\ $d$}] [{g̱abi \\ $\lambda d\lambda P\lambda x.\#x=d \wedge P(x)$ \\ $\type{d}{\type{\type{e}{t}}{\type{e}{t}}}$}]] [{smex \\ $\lambda x.\text{bear}(x)$ \\ $\type{e}{t}$}]]
+    \end{forest}
+\end{exe}
+
+While both of these analyses provide a starting point for \textit{g̱abi} in argument positions, they fail to do the following: 
+
+\begin{itemize}
+    \item The "exactly" reading of \textit{g̱abi} is not guaranteed. This will presumably be instantiated if it composes with a definite determiner, however this is not guaranteed by the denotation. 
+    \item Predicative \textit{g̱abi} is not explained. \textit{g̱abi} can act predicatively in relative bare contexts (e.g. \ref{ex:xwsdinsofus}), and it is unclear what gives g̱abi existential force in this case.
+    \item The optionality of \textit{g̱abi} is not explained. Under this analysis, all numerals have to compose with a \textit{many}-style opertaor. We might posit a null \textsc{many} that is in complementary distribution with \textit{g̱abi}, however this does not yield much explanatory power. 
+\end{itemize}
+
+\subsection{\textit{g̱abi} as Scontras (2014)-style \textit{amount}}
+
+Scontras (2014) investigates the semantics of \textit{amount}, for example \textit{I ate that amount of apples}. \textit{g̱abi} and \textit{g̱asg̱oo} seem intuitively similar to English \textit{number} and \textit{amount}. 
+
+\begin{align*}
+   & \denote{amount}=\lambda k \lambda d. \exists n[d= {}^{\cap} \lambda x.\mu_f(x)=n \wedge \pi(k)(x)] \\
+& \text{where} \mu_f \text{ is a contextually-specified measure,}\\
+& n \text{ is some number in the range of teh measure } \mu_f\\
+& \text{ and } \pi \text{ is a contextually-supplied partiotining instantiation of }k
+\end{align*}
+
+
 
 \end{document}
