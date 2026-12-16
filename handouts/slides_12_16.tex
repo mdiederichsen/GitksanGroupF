@@ -226,7 +226,7 @@
 \midrule
 Predicative  & \xmark & \cmark \\
 Possessive & \cmark & \cmark \\
-NP-internal & \cmark & \xmark \\
+DP-internal & \cmark & \xmark \\
 \midrule
 Reading & not nec. maximal & maximal \\
 \bottomrule
@@ -348,8 +348,94 @@ Reading & not nec. maximal & maximal \\
   \end{columns}
 \end{frame}
 
+\begin{frame}{Analysis: Composition of DP-internal numeral}
+      \begin{columns}[T]
+    \column{0.3\textwidth}
+    LF for \textit{gwilun=hl hlg'i'y} `I [HAVE] three children':
+    \begin{itemize}
+        \item Possessive structure licenses a covert \textsc{have} (cf. \cite[540]{lebruynSwart2013have})
+        \begin{itemize}
+            \item Thus, numeral composes DP-internally
+            \item Existential closure gives "at least" reading
+        \end{itemize}
+        \item Assume a covert DP-internal counting operator \textsc{card} \parencite{scontras2014semantics,marti2020numerals}
+        \begin{itemize}
+            \item Requires an NP argument first
+        \end{itemize}
+    \end{itemize}
+    \column{0.7\textwidth}
+    \resizebox{\linewidth}{!}{%
+          \begin{forest}
+    for tree={
+    align=center,
+    l sep=20pt,
+    s sep=-3pt,
+}
+    [{\(t\) \\
+        \(\exists x[\text{child}(x) \wedge \mu_{\textsc{card}}(x) = 3 \wedge \textsc{have}(x)(\text{\Fsg})
+        ]\)}
+        [{
+            \(e\) \\
+            \textit{-'y} \\
+            \Fsg
+        }]
+        [{
+            \(\type{e}{t}\) \\
+            \(\lambda y.\exists x[\text{child}(x) \wedge  
+            \mu_{\textsc{card}}(x) = 3 \wedge \textsc{have}(x)(y)
+            ]\)}
+            [{
+                \(\type{et}{et}\) \\
+                \textsc{have} \\
+                \(\lambda P.\lambda y.\exists x[P(x) \wedge \textsc{have}(x)(y)
+                ]\)
+            }]
+            [{\(\type{e}{t}\) \\
+                \(\lambda x.\text{child}(x) \wedge \mu_{\textsc{card}}(x) = 3
+                \)
+            }
+                [{
+                    \(d\) \\
+                    \textit{gwilun} \\
+                    \(3\)
+                }]
+                [{
+                    \(\type{d}{et}\) \\
+                    \(\lambda d.\lambda x.\text{child}(x) \wedge \mu_{\textsc{card}}(x) = d
+                    \)
+                }
+                    [{
+                        \(\type{et}{\type{d}{et}}\) \\
+                        \textsc{card} \\
+                        \(\lambda P.\lambda d.\lambda x.P(x) \wedge \mu_{\textsc{card}}(x) = n
+                        \)
+                    }]
+                    [{
+                        \(\langle e,t\rangle\) \\
+                        \textit{hlgi} \\
+                        \(\lambda x.\text{child}(x)\)
+                    }]]]]]
+    \end{forest}
+    }
+  \end{columns}
+\end{frame}
+
 \begin{frame}{Analysis: Composition of \textit{g̱abi} with \textit{am} `enough'}
-    Logical form for \textit{am(hl) g̱abiihl maa'y} `the amount of berries is good / enough': \\ 
+      \begin{columns}[T]
+    \column{0.35\textwidth}
+   LF for \textit{am(hl) g̱abiihl maa'y} `the amount of berries is good': 
+    \begin{itemize}
+        \item \textit{g̱abi} takes an individual
+        \begin{itemize}
+            \item Maybe, counting has to be of a definite object
+        \end{itemize}
+        \item Assume a subset of adjectives are compatible with degrees
+        \begin{itemize}
+            \item Individual-taking \textit{am}: $\lambda e.\text{good}(e) \be d_c$
+        \end{itemize}
+        \item We get "the cardinality of berries is larger than a contextually defined standard"
+    \end{itemize}
+    \column{0.65\textwidth}
     \begin{forest}
         [{\(t\) \\ \(\mu_{\textsc{card}}(\iota x[\text{*berry}(x)]) \ge d_c\)}
             [{\(⟨d, t⟩\) \\
@@ -382,11 +468,8 @@ Reading & not nec. maximal & maximal \\
             ]
         ]
     \end{forest}
-
+  \end{columns}
 \end{frame}
-
-
-
 
 
 \section{Discussion}
