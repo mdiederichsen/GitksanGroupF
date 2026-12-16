@@ -191,6 +191,83 @@
 
 
 \section{Analysis}
+\begin{frame}{Analysis: Composition of \textit{g̱abi} with a numeral}
+    Logical form for \textit{xwsdins(hl) g̱abii'm} `we [BE] five': \\ 
+    \begin{forest}
+        [{\(t\) \\ \(\mu_{\textsc{card}}(\Fpl) = 5\)}
+            [{  \(d\) \\
+                \textit{xwsdins} \\ 
+                5
+            }]
+            [{
+                \(⟨d, t⟩\) \\
+                \(\lambda d'. 
+                    \mu_{\textsc{card}}(\Fpl) = d'
+                \)
+            }
+                [{  
+                    \(⟨d, dt⟩\) \\
+                    \textsc{equ} \\
+                    \(\lambda d. \lambda d'. 
+                        d = d'
+                    \)
+                }]
+                [{\(d\) \\ \(\mu_{\textsc{card}}(\Fpl)\)}
+                    [{
+                        \(⟨e, d⟩\) \\ 
+                        \textit{g̱abi} \\
+                        \(\lambda x . \mu_{\textsc{card}}(x)\)
+                    }]
+                    [{
+                        \(e\) \\
+                        \textit{'m} \\
+                        \Fpl
+                    }]
+                ]
+            ]
+        ]
+    \end{forest}
+\end{frame}
+
+\begin{frame}{Analysis: Composition of \textit{g̱abi} with \textit{am} `enough'}
+    Logical form for \textit{am(hl) g̱abiihl maa'y} `there are enough berries', `the amount of berries is good': \\ 
+    \begin{forest}
+        [{\(t\) \\ \(\mu_{\textsc{card}}(\iota x[\text{*berry}(x)]) \ge d_c\)}
+            [{\(⟨d, t⟩\) \\
+                \textit{am} \\ 
+                \(\lambda d. d \ge d_c\)
+            }]
+            [{\(d\) \\
+                    \(\mu_{\textsc{card}}(\iota x[\text{*berry}(x)])\)
+            }
+                [{
+                    \(⟨e, d⟩\) \\ 
+                    \textit{g̱abi} \\
+                    \(\lambda x . \mu_{\textsc{card}}(x)\)
+                }]
+                [{\(e\) \\
+                    \(\iota x[\text{*berry}(x)]\)
+                }
+                    [{\(⟨et, e⟩\) \\
+                        =\textit{hl} \\ 
+                        \(\lambda P . 
+                            \iota x[P(x)]
+                        \)
+                    }]
+                    [{
+                        \(⟨e, t⟩\) \\
+                        \textit{maa'y} \\
+                        \(\lambda x . \text{*berry}(x)\)
+                    }]
+                ]
+            ]
+        ]
+    \end{forest}
+
+\end{frame}
+
+
+
 
 
 \section{Discussion}
