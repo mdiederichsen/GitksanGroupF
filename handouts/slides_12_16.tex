@@ -2,7 +2,8 @@
 \usefonttheme{serif}
 \usefonttheme{professionalfonts}
 \setbeamertemplate{navigation symbols}{}
-\setbeamertemplate{footline}[frame number] 
+\setbeamertemplate{footline}[frame number]
+\setbeamertemplate{bibliography item}{}
 
 \usetheme{default}
 
@@ -116,7 +117,7 @@
     \glll xbi'l *(g̱abiihl) smexhl g̱at'uuts'xwit \\
     xbi'l g̱abii=hl smex=hl g̱a-t'uuts'xw-it \\
     ten  \Cnt{}=\Cn{} bear=\Cn{} \Distr{}-black-\Sx{}   \\
-    `There are ten black bears.' \\
+    `There are ten black bears.' \hfill HH.2026.10.08 (VF) \\
     Comment: \textit{If there's ten black bears, there has to be something else you put on there.\textit{ xbi'l smexhl g̱at'uuts'xwit} doesn't say anything.}
 \end{exe}
 \end{frame}
@@ -197,27 +198,6 @@
 
 \end{frame}
 
-
-\begin{frame}{\textit{g̱abi} with a predicative numeral}
-    \begin{itemize}
-        \item The reading of Num + \textit{g̱abi} seems to be necessarily maximal.
-        \item The same is not true for numerals without \textit{g̱abi}.
-    \end{itemize}
-    \begin{exe}
-    \ex \textbf{Context: }You are invited to a soccer game and there is a requirement that you bring at least three more people. In fact, you bring five friends.
-    \begin{xlist}
-        \item \glll da'witxwinhl gwilunhl ensiip'insxwaa\\
-            da-'witxw-n=hl gwilun=hl en-siip'-in-sxw=aa\\
-            \Com{}-come-\Ssg{}.\Ii{}=\Cn{} three.\Hum{}=\Cn{} \Nmlz{}-like-\Caus2{}-\Antip{}=\Q{} \\
-            \glt "Did you bring three friends?" \hfill HH.2026.11.19 (SF)
-        \item \glll ee, da'witxw'yhl gwilunhl ensiip'insxw \\
-            ee, da-'witxw-'y=hl gwilun=hl en-siip'-in-sxw \\
-            yes, \Com{}-come-\Fsg{}.\Ii{}=\Cn{} three.\Hum{}=\Cn{} \Nmlz{}-like-\Caus2{}-\Antip{}=\Q{} \\
-            \glt "Yes, I brought three friends." \hfill HH.2026.11.19 (SF)
-    \end{xlist}
-\end{exe}
-\end{frame}
-
 \begin{frame}{\textit{g̱abi} with a predicative numeral}
     \begin{itemize}
         \item \textit{g̱abi} seems to \textbf{require} a predicative numeral (for HH)
@@ -236,8 +216,8 @@
 \end{exe}
 \end{frame}
 
-\begin{frame}{The empirical picture: recap}
-    What we want our denotation to capture:
+\begin{frame}{The empirical picture: Recap}
+    What we want our analysis to capture:
 
 \begin{center}
 \begin{tabular}{l c c}
@@ -296,9 +276,42 @@ Reading & not nec. maximal & maximal \\
 
 
 \section{Analysis}
+
+\begin{frame}{Analysis: $\denote{g̱abi}$}
+    Some preliminaries:
+    \begin{itemize}
+        \item We assume degrees are a basic semantic type $d$
+        \item We assume numerals to be degree-denoting (e.g., \cite[7]{bylinina2020numeral})
+        \begin{itemize}
+            \item Hence, need operators to compose
+        \end{itemize}
+        \item We define $\mu_{\textsc{card}}$ as a measure function of cardinalities (cf. \textsc{nu} in \cite
+        {krifka1989nominal})
+    \end{itemize}
+    We propose a denotation of type $\type{e}{d}$: 
+    \[\denote{g̱abi} = \lambda x.\mu_{\textsc{card}}(x)\]
+    
+\end{frame}
+
+
 \begin{frame}{Analysis: Composition of \textit{g̱abi} with a numeral}
-    Logical form for \textit{xwsdins(hl) g̱abii'm} `we [BE] five': \\ 
-    \begin{forest}
+      \begin{columns}[T]
+    \column{0.45\textwidth}
+    LF for \textit{xwsdins(hl) g̱abii'm} `we [BE] five':
+    \begin{itemize}
+        \item Assume that the \Fpl{} agreement marker \textit{'m} composes like overt pronoun
+        \item The composition of identical types $d$ licenses an equative copula $\textsc{equ}$
+        \begin{itemize}
+            \item \# \textit{xwsdins 'nuu'm} because $d \neq e$
+        \end{itemize}
+        \item $\mu_{\textsc{card}}(x)$ pulls out the maximal cardinality of the individual $x$
+        \item Copular structure evaluates to T iff the numeral is equal to the maximal cardinality of $x$
+        \begin{itemize}
+            \item Hence, maximal interpretation is derived
+        \end{itemize}
+    \end{itemize}
+    \column{0.55\textwidth}
+          \begin{forest}
         [{\(t\) \\ \(\mu_{\textsc{card}}(\Fpl) = 5\)}
             [{  \(d\) \\
                 \textit{xwsdins} \\ 
@@ -332,6 +345,7 @@ Reading & not nec. maximal & maximal \\
             ]
         ]
     \end{forest}
+  \end{columns}
 \end{frame}
 
 \begin{frame}{Analysis: Composition of \textit{g̱abi} with \textit{am} `enough'}
@@ -378,6 +392,7 @@ Reading & not nec. maximal & maximal \\
 \section{Discussion}
 
 \begin{frame}{References}
+    \renewcommand*{\bibfont}{\scriptsize}
     \printbibliography
 \end{frame}
 
