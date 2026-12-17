@@ -1,7 +1,9 @@
 \usepackage{fancyhdr}
 
+\providecommand{\projroot}{..}
+
 \usepackage[backend=biber,
-		style=../citations/lsalike,
+		style=\projroot/citations/lsalike,
 		useprefix=true,
 		ibidtracker=false,
 		% firstinits=false, % deprecated
@@ -52,7 +54,7 @@
 \newcommand{\cmark}{\ding{51}}%
 \newcommand{\xmark}{\ding{55}}%
 
-\addbibresource{../citations/GitksanGroupF.bib}
+\addbibresource{\projroot/citations/GitksanGroupF.bib}
 
 %% continue adding here!
 \newleipzig{cn}{cn}{common noun connective}
